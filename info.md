@@ -1,0 +1,1 @@
+Convert HTML content to clean, readable plain text by removing all HTML tags and formatting. Useful for extracting readable content from web pages or HTML strings.
